@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mayoristas GST3D · Snapmaker U1</title>
+<meta name="claude:search" content="Página mayorista de una tienda de impresión 3D con la preventa de la Snapmaker U1 para revendedores y talleres. Explica las condiciones de la compra inicial, los pasos para reservar y las preguntas frecuentes, sin mostrar precios. Estilo de tienda online clara con banner oscuro violeta, tipografía Poppins y botones para consultar por WhatsApp o mail.">
+<meta name="description" content="Sección mayorista de GST3D: preventa de Snapmaker U1 desde 3 equipos, con seña y despacho a fin de febrero 2027. Pedí tu cotización por WhatsApp o mail.">
+<meta name="theme-color" content="#ffffff">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap">
+<style>
+/* VOICE: tranquila y comercial, como una página más de gst3d.com.ar; habla con revendedores y talleres.
+   IDEA: la ficha de una preventa mayorista: condiciones claras, pasos y un solo producto protagonista.
+   PICTURE: la Snapmaker U1 grande sobre un banner violeta oscuro, como los banners de la tienda.
+   COLOUR and TYPE: blanco de la tienda, violeta #8959d8 de sus botones, banner #1d0d2e, lila #cb6bec; Poppins 800/600/400.
+   LAYOUT: header blanco, banner con texto y equipo, fila de condiciones, pasos, ficha del producto, beneficio, preguntas, contacto y pie oscuro. */
+:root{color-scheme:light;--bg:#fff;--ink:#1a1a1c;--muted:#5d5866;--line:#e7e3ec;--soft:#f4f1f8;--tint:#efe7fb;--brand:#8959d8;--brand-2:#764bbb;--lilac:#cb6bec;--night:#1d0d2e;--night-2:#2b1446;--foot:#141317}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Poppins,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2)}
+:focus-visible{outline:3px solid var(--lilac);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
+h1,h2,h3{margin:0;text-wrap:balance}
+h2{font-size:clamp(26px,3vw,34px);line-height:1.15;font-weight:800}
+.lead{color:var(--muted);font-size:17px;max-width:62ch;margin:10px 0 0}
+
+/* Botones */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 24px;border-radius:8px;font:600 15px/1 Poppins,sans-serif;text-decoration:none;white-space:nowrap;transition:background .15s,color .15s,border-color .15s}
+.btn svg{flex:none}
+.btn-main{background:var(--brand);color:#fff}.btn-main:hover{background:var(--brand-2);color:#fff}
+.btn-line{border:1.5px solid rgba(255,255,255,.55);color:#fff}.btn-line:hover{background:rgba(255,255,255,.1);color:#fff}
+.btn-ghost{border:1.5px solid var(--line);color:var(--ink)}.btn-ghost:hover{border-color:var(--brand);color:var(--brand-2)}
+
+/* Header */
+.top{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{height:72px;display:flex;align-items:center;gap:28px}
+.logo img{height:46px;width:auto}
+.top nav{display:flex;gap:26px;margin-left:auto;font-size:14px;font-weight:500}
+.top nav a{color:var(--ink);text-decoration:none}.top nav a:hover{color:var(--brand)}
+.top .btn{min-height:42px;padding:0 18px;font-size:14px}
+.crumbs{font-size:13px;color:var(--muted);padding:18px 0 0}
+.crumbs a{color:var(--muted);text-decoration:none}.crumbs a:hover{color:var(--brand)}
+
+/* Banner */
+.hero{margin-top:14px;border-radius:18px;background:var(--night);color:#fff;overflow:hidden;position:relative;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);align-items:center}
+.hero::before{content:"";position:absolute;right:-8%;bottom:-30%;width:70%;height:90%;background:radial-gradient(closest-side,rgba(203,107,236,.42),rgba(203,107,236,0));pointer-events:none}
+.hero-copy{position:relative;padding:clamp(28px,5vw,64px)}
+.tag{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:999px;background:rgba(203,107,236,.18);color:#f0d6fb;font-size:13px;font-weight:600}
+.tag i{width:8px;height:8px;border-radius:50%;background:var(--lilac)}
+.hero h1{margin-top:18px;font-size:clamp(32px,3.8vw,48px);line-height:1.05;font-weight:800;letter-spacing:-.01em}
+.hero p{margin:16px 0 0;font-size:17px;color:rgba(255,255,255,.82);max-width:46ch}
+.hero-ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.hero-note{margin-top:18px;font-size:13px;color:rgba(255,255,255,.62)}
+.hero-pic{position:relative;align-self:stretch;display:flex;align-items:flex-end;justify-content:center;padding:36px 32px 0}
+.hero-pic img{width:min(100%,420px);filter:drop-shadow(0 28px 40px rgba(0,0,0,.45))}
+.hero-pic .brand{position:absolute;top:28px;right:32px;height:22px;width:auto;opacity:.9}
+
+/* Condiciones */
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:22px}
+.fact{display:flex;align-items:center;gap:14px;padding:16px 18px;border:1px solid var(--line);border-radius:12px;background:#fff}
+.ic{flex:none;width:46px;height:46px;border-radius:50%;background:var(--tint);display:grid!important;place-items:center;color:var(--brand)}
+.fact b{display:block;font-size:15px;font-weight:700;line-height:1.3}
+.fact div span{display:block;font-size:13px;color:var(--muted);line-height:1.4}
+
+section.band{padding:clamp(48px,6vw,84px) 0 0}
+
+/* Pasos */
+.steps{list-style:none;margin:32px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;counter-reset:s}
+.steps li{position:relative;padding:22px 22px 24px;border-radius:12px;background:var(--soft);counter-increment:s}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--brand);color:#fff;font-weight:700;font-size:15px}
+.steps li:not(:last-child)::after{content:"";position:absolute;top:38px;left:62px;right:-18px;height:2px;background:repeating-linear-gradient(90deg,var(--brand) 0 6px,transparent 6px 12px);opacity:.35}
+.steps h3{margin-top:16px;font-size:17px;font-weight:700;line-height:1.3}
+.steps p{margin:6px 0 0;font-size:14.5px;color:var(--muted)}
+
+/* Producto */
+.prod{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;margin-top:32px}
+.prod-pic{border-radius:16px;background:var(--soft);padding:36px;display:grid;place-items:center;position:relative}
+.prod-pic img{width:min(100%,420px)}
+.prod-pic .chip{position:absolute;top:18px;left:18px;padding:6px 12px;border-radius:999px;background:#fff;border:1px solid var(--line);font-size:12px;font-weight:600;color:var(--brand-2)}
+.prod h3{font-size:clamp(26px,2.6vw,32px);font-weight:800;line-height:1.1}
+.prod .sub{margin:8px 0 0;color:var(--muted)}
+.feat{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:14px}
+.feat li{display:grid;grid-template-columns:24px minmax(0,1fr);gap:12px;font-size:15.5px}
+.feat svg{margin-top:3px;color:var(--brand)}
+.feat b{font-weight:600}
+.incl{margin-top:24px;padding:16px 18px;border-radius:12px;border:1px dashed #cdbfe0;font-size:14.5px;color:var(--muted)}
+.incl b{color:var(--ink);font-weight:600}
+
+/* Beneficio */
+.perk{margin-top:clamp(48px,6vw,84px);border-radius:18px;background:var(--tint);display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;padding:clamp(26px,4vw,48px);align-items:center}
+.perk h2{font-size:clamp(24px,2.6vw,30px)}
+.perk p{margin:10px 0 0;color:#4b4456;max-width:56ch}
+.soon{border-radius:14px;background:#fff;padding:22px 24px;border:1px solid #e0d3f3}
+.soon b{display:block;font-weight:700}
+.soon span{display:block;margin-top:4px;font-size:14.5px;color:var(--muted)}
+
+/* Preguntas */
+.faq{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);gap:clamp(24px,4vw,64px)}
+.qa{border-top:1px solid var(--line)}
+.qa details{border-bottom:1px solid var(--line)}
+.qa summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0;font-weight:600;font-size:16px;min-height:44px}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary::after{content:"+";flex:none;width:30px;height:30px;border-radius:50%;border:1.5px solid var(--brand);color:var(--brand);display:grid;place-items:center;font-size:18px;line-height:1;transition:transform .2s}
+.qa details[open] summary::after{transform:rotate(45deg);background:var(--brand);color:#fff}
+.qa p{margin:-4px 0 18px;color:var(--muted);max-width:62ch}
+
+/* Contacto */
+.contact{margin-top:clamp(56px,7vw,96px);background:var(--night);color:#fff}
+.contact .wrap{padding-top:clamp(40px,5vw,64px);padding-bottom:clamp(40px,5vw,64px);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:center}
+.contact h2{color:#fff}
+.contact p{margin:10px 0 0;color:rgba(255,255,255,.78);max-width:50ch}
+.ways{display:grid;gap:12px}
+.way{display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:12px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);color:#fff;text-decoration:none;transition:background .15s,border-color .15s}
+.way:hover{background:rgba(255,255,255,.1);border-color:var(--lilac);color:#fff}
+.way .ic{background:rgba(203,107,236,.2);color:#f0d6fb}
+.way b{display:block;font-weight:600}
+.way > span > span{display:block;font-size:14px;color:rgba(255,255,255,.7);overflow-wrap:anywhere}
+footer{background:var(--foot);color:rgba(255,255,255,.7);font-size:13px}
+footer .wrap{padding-top:28px;padding-bottom:28px;display:flex;flex-wrap:wrap;gap:18px 32px;align-items:center}
+footer img{height:44px;width:auto}
+footer nav{display:flex;flex-wrap:wrap;gap:8px 22px;margin-left:auto}
+footer a{color:rgba(255,255,255,.8);text-decoration:none}footer a:hover{color:#fff}
+
+@media (prefers-reduced-motion:no-preference){
+  .hero-pic img{animation:up .9s cubic-bezier(.2,.7,.2,1) both}
+  @keyframes up{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+}
+@media (max-width:1000px){
+  .facts{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .steps li::after{display:none}
+  .top nav{display:none}
+  .top .btn-ghost{margin-left:auto}
+}
+@media (max-width:760px){
+  .hero{grid-template-columns:1fr}
+  .hero-pic{padding:0 24px;order:-1;min-height:0}
+  .hero-pic img{width:min(78%,320px);margin-top:28px}
+  .hero-pic .brand{display:none}
+  .hero-copy{padding-top:8px}
+  .prod,.perk,.faq,.contact .wrap{grid-template-columns:1fr}
+}
+@media (max-width:600px){
+  .top .wrap{height:64px;gap:12px}
+  .logo img{height:38px}
+  .top .btn-ghost{display:none}
+  .top .btn-main{margin-left:auto}
+  .facts,.steps{grid-template-columns:1fr}
+  .hero-ctas .btn{flex:1 1 100%}
+  .prod-pic{padding:28px 20px}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="https://gst3d.com.ar/" aria-label="GST3D, ir a la tienda"><img src="assets/logo-gst3d-dark.png" alt="Dileo GST3D" width="400" height="332"></a>
+    <nav aria-label="Secciones">
+      <a href="#condiciones">Condiciones</a>
+      <a href="#como-funciona">Cómo funciona</a>
+      <a href="#equipo">Snapmaker U1</a>
+      <a href="#preguntas">Preguntas</a>
+    </nav>
+    <a class="btn btn-ghost" href="https://gst3d.com.ar/">Ir a la tienda</a>
+    <a class="btn btn-main js-wa" href="#" target="_blank" rel="noopener">Pedir cotización</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="crumbs"><a href="https://gst3d.com.ar/">Inicio</a> / Mayoristas</div>
+
+  <section class="hero" aria-labelledby="t">
+    <div class="hero-copy">
+      <span class="tag"><i aria-hidden="true"></i>Preventa febrero 2027 · Cupos limitados</span>
+      <h1 id="t">Snapmaker U1 al por mayor para tu negocio</h1>
+      <p>Compra inicial desde 3 equipos para revendedores y talleres. Reservás con seña y te los despachamos a fin de febrero.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-main js-wa" href="#" target="_blank" rel="noopener">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 3.5A11 11 0 0 0 3.6 17.1L2.5 21.5l4.5-1.1A11 11 0 1 0 20.5 3.5z"/><path d="M8.5 9.5c.5 2 2 3.5 4 4.5l1.2-1.2 2.3 1v1.7c-3.8.4-8.4-4.2-8-8h1.7l1 2.3z"/></svg>
+          Pedir cotización por WhatsApp</a>
+        <a class="btn btn-line js-mail" href="#">Escribir por mail</a>
+      </div>
+      <div class="hero-note">El precio te lo pasamos con la cotización. Los cupos se asignan por orden de seña.</div>
+    </div>
+    <div class="hero-pic">
+      <img class="brand" src="assets/logo-snapmaker-white.png" alt="Snapmaker" width="313" height="61">
+      <img src="assets/snapmaker-u1.webp" alt="Impresora 3D Snapmaker U1 con cuatro rollos de filamento" width="751" height="864">
+    </div>
+  </section>
+
+  <div class="facts" id="condiciones" aria-label="Condiciones de la compra inicial">
+    <div class="fact"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8l-9-5-9 5 9 5 9-5z"/><path d="M3 8v8l9 5 9-5V8"/><path d="M12 13v8"/></svg></span><div><b>Desde 3 equipos</b><span>Mínimo de la compra inicial</span></div></div>
+    <div class="fact"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="M2.5 10h19"/><path d="M6.5 15h4"/></svg></span><div><b>Seña del 50%</b><span>El saldo, antes del despacho</span></div></div>
+    <div class="fact"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1.5 6h12v10h-12z"/><path d="M13.5 9h4.5l3 3.5V16h-7.5"/><circle cx="6" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg></span><div><b>Fin de febrero 2027</b><span>Despacho a todo el país</span></div></div>
+    <div class="fact"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3"/></svg></span><div><b>4 rollos de prueba</b><span>Incluidos con cada equipo</span></div></div>
+  </div>
+
+  <section class="band" id="como-funciona" aria-labelledby="t2">
+    <h2 id="t2">Cómo es la compra</h2>
+    <p class="lead">Por ahora la gestionamos en persona, por WhatsApp o mail, con un ejecutivo comercial que te acompaña en cada paso.</p>
+    <ol class="steps">
+      <li><h3>Pedí tu cotización</h3><p>Escribinos y te pasamos el precio mayorista y los cupos disponibles.</p></li>
+      <li><h3>Reservá con la seña</h3><p>Abonás el 50% del total. Los cupos de febrero se asignan por orden de seña.</p></li>
+      <li><h3>Completá el saldo</h3><p>Te avisamos cuando se acerca el despacho para abonar el 50% restante.</p></li>
+      <li><h3>Recibí tus equipos</h3><p>Despachamos a fin de febrero 2027, cada equipo con sus 4 rollos de prueba.</p></li>
+    </ol>
+  </section>
+
+  <section class="band" id="equipo" aria-labelledby="t3">
+    <h2 id="t3">El equipo</h2>
+    <div class="prod">
+      <div class="prod-pic">
+        <span class="chip">Preventa mayorista</span>
+        <img src="assets/snapmaker-u1.webp" alt="Snapmaker U1 de frente, con la puerta transparente y los rollos montados a los costados" width="751" height="864" loading="lazy">
+      </div>
+      <div>
+        <img src="assets/logo-snapmaker-dark.png" alt="Snapmaker" width="313" height="61" style="height:24px;width:auto;margin-bottom:14px">
+        <h3>Snapmaker U1</h3>
+        <p class="sub">Impresora 3D multicolor con cambio automático de cabezal, pensada para producir sin estar encima de la máquina.</p>
+        <ul class="feat">
+          <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span><b>Cuatro cabezales</b> que se intercambian solos: hasta 4 colores o materiales en una misma pieza.</span></li>
+          <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span><b>Menos desperdicio</b> al imprimir a color, porque cada filamento tiene su propio cabezal.</span></li>
+          <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span><b>Volumen de 270 × 270 × 270 mm</b> para piezas grandes o tandas de piezas chicas.</span></li>
+          <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span><b>Soporte local</b> de GST3D antes y después de la compra.</span></li>
+        </ul>
+        <div class="incl"><b>Incluye:</b> 4 rollos de prueba por equipo, para arrancar a imprimir apenas llega.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="perk" aria-labelledby="t4">
+    <div>
+      <h2 id="t4">Con esta compra ya sos mayorista de filamentos</h2>
+      <p>Si todavía no comprás filamento por mayor con nosotros, esta compra te da acceso a nuestros precios mayoristas de filamentos GST3D.</p>
+    </div>
+    <div class="soon">
+      <b>Muy pronto, web mayorista</b>
+      <span>Vas a poder hacer tus pedidos directo desde nuestra web mayorista. Mientras tanto, seguimos en contacto por WhatsApp o mail.</span>
+    </div>
+  </section>
+
+  <section class="band faq" id="preguntas" aria-labelledby="t5">
+    <div>
+      <h2 id="t5">Preguntas frecuentes</h2>
+      <p class="lead">Si te queda alguna duda, escribinos y te respondemos.</p>
+    </div>
+    <div class="qa">
+      <details open><summary>¿Cuál es el precio mayorista?</summary><p>Te lo pasamos con la cotización, por WhatsApp o mail. Es un precio especial de compra inicial para revendedores y talleres.</p></details>
+      <details><summary>¿Puedo comprar menos de 3 equipos?</summary><p>La compra inicial mayorista es desde 3 equipos. Si necesitás una sola unidad, la podés comprar en la tienda.</p></details>
+      <details><summary>¿Cómo se paga?</summary><p>Reservás con una seña del 50% del total y abonás el saldo antes del despacho.</p></details>
+      <details><summary>¿Cuándo llegan los equipos?</summary><p>El despacho de esta preventa es a fin de febrero de 2027. Enviamos a todo el país.</p></details>
+      <details><summary>¿Hay cupos?</summary><p>Sí, los cupos de febrero son limitados y se asignan por orden de seña.</p></details>
+      <details><summary>¿Qué incluye cada equipo?</summary><p>Cada Snapmaker U1 viene con 4 rollos de prueba. Además, con esta compra accedés a nuestros precios mayoristas de filamentos.</p></details>
+    </div>
+  </section>
+</main>
+
+<section class="contact" aria-labelledby="t6">
+  <div class="wrap">
+    <div>
+      <h2 id="t6">Reservá tu cupo de febrero</h2>
+      <p>Escribinos por WhatsApp o mail con la cantidad de equipos que necesitás y te enviamos la cotización.</p>
+    </div>
+    <div class="ways">
+      <a class="way js-wa" href="#" target="_blank" rel="noopener">
+        <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 3.5A11 11 0 0 0 3.6 17.1L2.5 21.5l4.5-1.1A11 11 0 1 0 20.5 3.5z"/><path d="M8.5 9.5c.5 2 2 3.5 4 4.5l1.2-1.2 2.3 1v1.7c-3.8.4-8.4-4.2-8-8h1.7l1 2.3z"/></svg></span>
+        <span><b>WhatsApp</b><span>+54 9 11 7668-5027</span></span>
+      </a>
+      <a class="way js-mail" href="#">
+        <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="M3 6l9 7 9-7"/></svg></span>
+        <span><b>Mail</b><span>argentina@gst3d.com</span></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <img src="assets/logo-gst3d-white.png" alt="Dileo GST3D" width="400" height="332" loading="lazy">
+    <span>Sección mayorista de GST3D. Condiciones válidas para la preventa de febrero 2027, sujetas a disponibilidad de cupos.</span>
+    <nav aria-label="Tienda">
+      <a href="https://gst3d.com.ar/">Tienda</a>
+      <a href="https://gst3d.com.ar/impresoras-3d/snapmaker/">Snapmaker</a>
+      <a href="https://gst3d.com.ar/filamentos/">Filamentos</a>
+      <a href="https://gst3d.com.ar/contacto/">Contacto</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+{
+  const CONTACT = {
+    whatsapp: '5491176685027',
+    mail: 'argentina@gst3d.com',
+    msg: 'Hola! Quiero cotizar la Snapmaker U1 mayorista de la preventa de febrero. Necesito ___ equipos.',
+    subject: 'Cotización mayorista Snapmaker U1 - preventa febrero'
+  };
+  const wa = 'https://wa.me/' + CONTACT.whatsapp + '?text=' + encodeURIComponent(CONTACT.msg);
+  const mail = 'mailto:' + CONTACT.mail + '?subject=' + encodeURIComponent(CONTACT.subject) + '&body=' + encodeURIComponent(CONTACT.msg);
+  document.querySelectorAll('.js-wa').forEach((a) => { a.href = wa; });
+  document.querySelectorAll('.js-mail').forEach((a) => { a.href = mail; });
+}
+</script>
+</body>
+</html>
